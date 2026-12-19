@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://duklbu45mk6nn"]
+
+[ext_resource type="Script" uid="uid://dhm3icr5n4f5u" path="res://ballon.gd.gd" id="1_t8bqt"]
+[ext_resource type="Texture2D" uid="uid://cutaicc0yo12h" path="res://Assets/bad_balloon.png" id="1_t8k3v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ykjfy"]
+radius = 75.32596
+
+[node name="Area2D" type="Area2D" unique_id=2023153514]
+script = ExtResource("1_t8bqt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=172992368]
+texture = ExtResource("1_t8k3v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2096142621]
+shape = SubResource("CircleShape2D_ykjfy")

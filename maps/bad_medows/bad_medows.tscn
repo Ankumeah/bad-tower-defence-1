@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bh65k4y645us0"]
+
+[ext_resource type="Script" uid="uid://y2q12mfqjit" path="res://maps/bad_medows/bad_medows.gd" id="1_raq02"]
+[ext_resource type="PackedScene" uid="uid://dbvrpwwhvuvij" path="res://maps/map.tscn" id="2_asejv"]
+
+[node name="Node2D" type="Node2D" unique_id=924523996]
+script = ExtResource("1_raq02")
+
+[node name="Node2D" parent="." unique_id=1161581618 instance=ExtResource("2_asejv")]
