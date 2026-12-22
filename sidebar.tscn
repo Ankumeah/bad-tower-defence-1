@@ -1,0 +1,147 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sidebar.gd" id="1_lu6np"]
+[ext_resource type="Texture2D" path="res://Assets/bad_tac_shooter.png" id="2_uwvo2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hoeub"]
+bg_color = Color(0.09, 0.12, 0.1, 0.94)
+border_width_left = 2
+border_color = Color(0.3, 0.45, 0.34, 0.9)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_thefd"]
+bg_color = Color(0.16, 0.2, 0.17, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.62, 0.47, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hpwuh"]
+bg_color = Color(0.2, 0.4, 0.27, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.62, 0.47, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1lln"]
+bg_color = Color(0.22, 0.28, 0.23, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.62, 0.47, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ysgnd"]
+bg_color = Color(0.22, 0.28, 0.23, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.62, 0.47, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Sidebar" type="CanvasLayer" unique_id=1909785230]
+layer = 10
+script = ExtResource("1_lu6np")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1816765380]
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -280.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hoeub")
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1918656702]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=851014000]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox" unique_id=462342570]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "TOWERS"
+horizontal_alignment = 1
+
+[node name="CoinsLabel" type="Label" parent="Panel/Margin/VBox" unique_id=959084791]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.35, 1)
+theme_override_font_sizes/font_size = 22
+text = "Coins: 1000"
+horizontal_alignment = 1
+
+[node name="Separator" type="HSeparator" parent="Panel/Margin/VBox" unique_id=73283660]
+layout_mode = 2
+
+[node name="TacShooterButton" type="Button" parent="Panel/Margin/VBox" unique_id=1428221968]
+custom_minimum_size = Vector2(0, 170)
+layout_mode = 2
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_thefd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hpwuh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_c1lln")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ysgnd")
+toggle_mode = true
+
+[node name="Content" type="VBoxContainer" parent="Panel/Margin/VBox/TacShooterButton" unique_id=610894309]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+mouse_filter = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Panel/Margin/VBox/TacShooterButton/Content" unique_id=40672211]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("2_uwvo2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TowerLabel" type="Label" parent="Panel/Margin/VBox/TacShooterButton/Content" unique_id=50785389]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+text = "Tac Shooter
+650 coins"
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="Panel/Margin/VBox" unique_id=649724534]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.85, 0.8, 1)
+theme_override_font_sizes/font_size = 16
+text = "Select a tower, then click the map to place it."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[connection signal="toggled" from="Panel/Margin/VBox/TacShooterButton" to="." method="_on_tower_button_toggled"]

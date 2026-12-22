@@ -8,9 +8,14 @@ var t: float = 0.0
 var active: bool = true
 
 signal reached_end()
+signal popped()
 
-func _ready() -> void:
-	pass
+func pop() -> void:
+	if not active:
+		return
+	active = false
+	popped.emit()
+	queue_free()
 
 func set_path(p_path: Array[Vector2]) -> void:
 	path = p_path

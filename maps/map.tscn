@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dsnd1ekvu32mg" path="res://maps/map.gd" id="1_c7s6e"]
 [ext_resource type="Script" uid="uid://bsgm55vhkmgbk" path="res://maps/map_bg.gd" id="2_ers5l"]
+[ext_resource type="PackedScene" path="res://sidebar.tscn" id="3_side"]
 
 [node name="Node2D" type="Node2D" unique_id=1161581618]
 script = ExtResource("1_c7s6e")
@@ -14,3 +15,5 @@ script = ExtResource("2_ers5l")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2101567638]
 position = Vector2(575.99994, 323.99997)
+
+[node name="Sidebar" parent="." instance=ExtResource("3_side")]

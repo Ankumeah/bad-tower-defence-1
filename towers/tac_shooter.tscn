@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://towers/tac_shooter.gd" id="1_tac"]
+[ext_resource type="Texture2D" uid="uid://dkcvr23wh3d3a" path="res://Assets/bad_tac_shooter.png" id="2_tex"]
+
+[node name="TacShooter" type="Node2D"]
+script = ExtResource("1_tac")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_tex")
