@@ -18,4 +18,5 @@ Its definitely scuffed but it works!
 
 Made as a fan project inspired by the original Bloons Tower Defense.
 
-This is very very scuffed, ut pls let this work
+This is very very scuffed, but pls let this work
+Its fne if I get defelfated
