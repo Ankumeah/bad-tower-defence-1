@@ -1,23 +1,21 @@
-# Bad tower defence 1
+# Bad Tower Defence 1
 
-A bad clone of ballons tower defence 1
+A rough little clone of the original Bloons Tower Defense, made in Godot. I love the classic game, so I wanted to try recreating its simple, satisfying tower defence gameplay
 
-I really like ballons tower defence so I wanted to make a clone of the original in godot
+Its definitely scuffed but it works!
 
-This is really scuffed
+**What works**
+- Bloons spawn and follow the map
+- Tack Shooters fire at nearby bloons
+- Popping bloons earns you money
 
-## What works
+**What I struggled with**
+- Getting the map to scale properly
+- Making bloons pop consistently
+- Getting the Tack Shooters to shoot reliably
 
-- Ballons spawn
-- Tac shooters shoots
-- Money get
-- Yay
+**Play it here:** https://ankumeah.github.io/bad-tower-defence-1/
 
-## What issues I had
+Made as a fan project inspired by the original Bloons Tower Defense.
 
-Map not scaling
-Ballons not poping
-Shotter not shooting
-
-## How to run
-Go to https://ankumeah.github.io/bad-tower-defence-1/
+This is very very scuffed, ut pls let this work
